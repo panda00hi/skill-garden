@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {"id":"software-development","label":"Software Development","description":"Coding, architecture, debugging, code review, testing, and DevOps."},
+    {"id":"design-creativity","label":"Design & Creativity","description":"Visual design, image generation, branding, UI/UX, and creative work."},
+    {"id":"productivity-life","label":"Productivity & Life","description":"Planning, learning, communication, and everyday workflows."},
+    {"id":"research-knowledge","label":"Research & Knowledge","description":"Research, analysis, knowledge management, and information extraction."},
+    {"id":"tools-automation","label":"Tools & Automation","description":"Browser, files, automation, APIs, and tool workflows."}
+  ]
+}
