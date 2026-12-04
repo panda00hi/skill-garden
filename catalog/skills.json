@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "generated_by": "toolkit/scripts/build_catalog.py",
+  "skills": [
+    {
+      "name": "expressive-ink-art",
+      "title": "expressive-ink-art",
+      "description": "Create expressive contemporary ink-inspired artwork with deliberate composition, controlled palettes, layered media, and clear art direction. Use when generating or refining artistic images with an East Asian ink, watercolor, or mixed-media visual language; not for photorealistic product renders or routine image edits.",
+      "category": "design-creativity",
+      "source": "original",
+      "maturity": "draft",
+      "path": "skills/design-creativity/expressive-ink-art/SKILL.md",
+      "tags": ["image-generation", "visual-art", "ink-art", "watercolor", "composition", "creative-direction"]
+    }
+  ]
+}
