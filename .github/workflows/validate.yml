@@ -1,0 +1,19 @@
+name: Validate Skill Garden
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate skill metadata and structure
+        run: python toolkit/scripts/validate_skills.py
+      - name: Check generated catalog
+        run: python toolkit/scripts/build_catalog.py --check
