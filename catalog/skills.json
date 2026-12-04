@@ -10,7 +10,14 @@
       "source": "original",
       "maturity": "draft",
       "path": "skills/design-creativity/expressive-ink-art/SKILL.md",
-      "tags": ["image-generation", "visual-art", "ink-art", "watercolor", "composition", "creative-direction"]
+      "tags": [
+        "image-generation",
+        "visual-art",
+        "ink-art",
+        "watercolor",
+        "composition",
+        "creative-direction"
+      ]
     }
   ]
 }
