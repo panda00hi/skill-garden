@@ -1,5 +1,7 @@
 # Skill Garden
 
+[**English**](README.md) | [简体中文](README.zh-CN.md)
+
 **Human-friendly. AI-discoverable.**
 
 Skill Garden is an organized collection of reusable AI skills. It is designed for people to browse and reuse skills easily, and for AI agents to discover, evaluate, and load the right capability with minimal context overhead.
@@ -36,7 +38,7 @@ A third-party skill is only redistributed when its license and source terms perm
 
 ## Contribute
 
-See [CONTRIBUTING.md](CONTRIBUTING.md), the [skill template](toolkit/SKILL_TEMPLATE.md), and the [quality checklist](toolkit/quality-checklist.md).
+See [`CONTRIBUTING.md`](CONTRIBUTING.md), the [skill template](toolkit/SKILL_TEMPLATE.md), and the [quality checklist](toolkit/quality-checklist.md).
 
 ## License
 
