@@ -1,5 +1,6 @@
 ---
 name: expressive-ink-art
+title: Expressive Ink Art
 description: >
   Create expressive contemporary ink-inspired artwork with deliberate
   composition, controlled palettes, layered media, and clear art direction.
