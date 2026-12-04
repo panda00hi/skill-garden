@@ -55,7 +55,7 @@ def build():
         items.append({
             "name": raw.get("name", ""),
             "title": raw.get("title", raw.get("name", "")),
-            "description": re.sub(r"\\s+", " ", raw.get("description", "")).strip(),
+            "description": re.sub(r"\s+", " ", raw.get("description", "")).strip(),
             "category": meta.get("category", ""),
             "source": meta.get("source", ""),
             "maturity": meta.get("maturity", ""),
