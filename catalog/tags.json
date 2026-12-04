@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "policy": "Tags are lowercase, hyphenated discovery hints. Prefer existing tags; add new ones only when they improve retrieval.",
+  "initial_tags": ["image-generation","visual-art","ink-art","watercolor","composition","creative-direction"]
+}
