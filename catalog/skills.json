@@ -18,6 +18,22 @@
         "composition",
         "creative-direction"
       ]
+    },
+    {
+      "name": "ui-typography",
+      "title": "UI Typography",
+      "description": "设计、实现或评审网页与产品界面的文字排版。适用于信息层级混乱、正文难读、中英混排不协调、断行不自然、字体加载跳动，以及制定字号与行高规范。仅修改文案内容或校对时无需触发。",
+      "category": "design-creativity",
+      "source": "original",
+      "maturity": "draft",
+      "path": "skills/design-creativity/ui-typography/SKILL.md",
+      "tags": [
+        "typography",
+        "ui-design",
+        "readability",
+        "chinese-typography",
+        "font-loading"
+      ]
     }
   ]
 }
